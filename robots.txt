@@ -1,4 +1,8 @@
+# This site is retired and redirects to https://jasonwsnow.com/photo/
+#
+# Crawling stays allowed on purpose. Blocking it would stop Google from ever
+# seeing the redirect, which would strand the old URLs in the index instead of
+# passing them through to the new site.
+
 User-agent: *
 Allow: /
-
-Sitemap: https://jasonsnowphotos.com/sitemap.xml

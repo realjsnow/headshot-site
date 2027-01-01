@@ -3,130 +3,58 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jason Snow Photography has moved</title>
 
-<title>About Jason — Las Vegas Headshot Photographer</title>
+<!-- This site is retired. Everything now lives at jasonwsnow.com/photo/.
+     Three layers so the redirect survives any one of them failing:
+       1. meta refresh at 0s  — Google treats this as a permanent redirect
+       2. location.replace()  — instant, and keeps this page out of history
+       3. the visible link    — for no-JS and for crawlers
+     No "noindex" on purpose: Google has to be able to index-and-follow this
+     page to pass the old URL's ranking signals through to the new one. -->
+<meta http-equiv="refresh" content="0; url=https://jasonwsnow.com/photo/">
+<link rel="canonical" href="https://jasonwsnow.com/photo/">
 
-<meta name="description" content="Meet Jason Snow, a Las Vegas headshot photographer working with actors, models, and creatives. See sample work and book an actor headshot session in Las Vegas, NV.">
-
-<meta name="keywords" content="Las Vegas headshot photographer, actor headshots Las Vegas, headshot photography Las Vegas, professional headshots Las Vegas, actor headshots Nevada, personal branding photographer Las Vegas">
-<link rel="canonical" href="https://jasonsnowphotos.com/about.html">
-
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://jasonsnowphotos.com/about.html">
-<meta property="og:title" content="About Jason Snow — Las Vegas Headshot Photographer">
-<meta property="og:description" content="Meet Jason Snow, a Las Vegas headshot photographer working with actors, models, and creatives.">
-<meta property="og:image" content="https://jasonsnowphotos.com/photos/og-share-image.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="798">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="About Jason Snow — Las Vegas Headshot Photographer">
-<meta name="twitter:description" content="Meet Jason Snow, a Las Vegas headshot photographer working with actors, models, and creatives.">
-<meta name="twitter:image" content="https://jasonsnowphotos.com/photos/og-share-image.jpg">
-
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
-<link rel="icon" type="image/png" href="favicon.png">
-<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
-
-<link rel="stylesheet" href="style.css">
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Jason Snow",
-  "url": "https://jasonsnowphotos.com/about.html",
-  "image": "https://jasonsnowphotos.com/photos/jason-snow-las-vegas-photographer.jpg",
-  "jobTitle": "Photographer",
-  "description": "Las Vegas based photographer and director specializing in headshots that make actors stand out to casting directors.",
-  "worksFor": {
-    "@type": "LocalBusiness",
-    "name": "Jason Snow Photography"
-  },
-  "homeLocation": {
-    "@type": "City",
-    "name": "Las Vegas"
+<style>
+  html, body { height: 100%; margin: 0; }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px;
+    background: #0d0d0d;
+    color: #f5f3f0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    text-align: center;
   }
-}
-</script>
+  h1 {
+    margin: 0 0 12px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+  }
+  p { margin: 0 0 22px; font-size: 0.95rem; color: #8a8579; }
+  a {
+    display: inline-block;
+    padding: 14px 24px;
+    border: 1px solid #333;
+    border-radius: 12px;
+    color: #f0b90b;
+    font-weight: 600;
+    text-decoration: none;
+  }
+</style>
 </head>
+<body>
 
-<body class="about-page">
-
-<div class="flash-overlay" id="flash-overlay"></div>
-
-<script>
-  if (sessionStorage.getItem('flashed')) {
-    document.getElementById('flash-overlay').remove();
-  } else {
-    sessionStorage.setItem('flashed', '1');
-  }
-</script>
-
-<div class="about-wrap">
-
-  <a class="btn back-btn" href="index.html">&larr; Back</a>
-
-  <header class="about-header">
-    <h1>Jason Snow</h1>
-    <p class="about-tagline">Director, Photographer, and Actor</p>
-  </header>
-
-  <section class="about-intro">
-
-    <div class="avatar">
-      <img src="photos/jason-snow-las-vegas-photographer.jpg" alt="Jason Snow, Las Vegas photographer, director, and actor">
-    </div>
-
-    <p class="about-bio-text">
-      Jason Snow is a Las Vegas based photographer and director specializing in headshots
-      that make actors stand out to casting directors. He has directed short films, acted in
-      TV stage productions, and taken photos with major artists, celebrities and politicians.
-    </p>
-
-  </section>
-
-  <section class="about-gallery">
-
-    <figure class="about-photo photo-a">
-      <div class="about-photo-frame">
-        <img src="photos/travel-photography-prague-street.jpg" loading="lazy" decoding="async" alt="Street photography in Prague, Czech Republic">
-      </div>
-      <figcaption class="about-caption">August 2024, Prague, Czech Republic &mdash; Walking down the street toward Prague Castle.</figcaption>
-    </figure>
-
-    <figure class="about-photo photo-b">
-      <div class="about-photo-frame">
-        <img src="photos/lifestyle-product-photography.jpg" loading="lazy" decoding="async" alt="Lifestyle product photography for children's lamps">
-      </div>
-      <figcaption class="about-caption">October 2025, Madrid, Spain &mdash; Holiday product photography for Sell Huggable children&rsquo;s lamps.</figcaption>
-    </figure>
-
-    <figure class="about-photo photo-c">
-      <div class="about-photo-frame">
-        <img src="photos/donny-osmond-battlebots-las-vegas.jpg" loading="lazy" decoding="async" alt="Donny Osmond with the crew at the BattleBots Arena in Las Vegas">
-      </div>
-      <figcaption class="about-caption">Donny Osmond, 2024 &mdash; We were brought on to take photos of Donny Osmond visiting the Battlebots Arena in Las Vegas.</figcaption>
-    </figure>
-
-  </section>
-
-  <footer class="about-footer">
-    <p>&copy; <span id="year"></span> Jason Snow</p>
-  </footer>
-
-</div>
-
-<script src="protect-images.js"></script>
+  <main>
+    <h1>This site has moved</h1>
+    <p>Jason Snow&rsquo;s photography now lives at jasonwsnow.com</p>
+    <a href="https://jasonwsnow.com/photo/">Continue &rarr;</a>
+  </main>
 
 <script>
-  document.getElementById('year').textContent = new Date().getFullYear();
+  location.replace('https://jasonwsnow.com/photo/');
 </script>
-
 </body>
 </html>

@@ -3,155 +3,58 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Photos by Jason Snow | #1 Headshots as Rated by Vegas Actors</title>
-<meta name="description" content="Book a professional headshot session with Jason Snow, a Las Vegas headshot photographer for actors, models, and creatives. Actor headshots, personal branding photos, and LinkedIn headshots in Las Vegas, NV.">
-<meta name="keywords" content="Las Vegas headshot photographer, actor headshots Las Vegas, headshot photography Las Vegas, professional headshots Las Vegas, actor headshots Nevada, personal branding photographer Las Vegas, LinkedIn headshots Las Vegas">
-<link rel="canonical" href="https://jasonsnowphotos.com/">
+<title>Jason Snow Photography has moved</title>
 
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://jasonsnowphotos.com/">
-<meta property="og:title" content="Photos by Jason Snow | #1 Headshots as Rated by Vegas Actors">
-<meta property="og:description" content="Book a professional headshot session with Jason Snow, a Las Vegas headshot photographer for actors, models, and creatives.">
-<meta property="og:image" content="https://jasonsnowphotos.com/photos/og-share-image.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="798">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Photos by Jason Snow | #1 Headshots as Rated by Vegas Actors">
-<meta name="twitter:description" content="Book a professional headshot session with Jason Snow, a Las Vegas headshot photographer for actors, models, and creatives.">
-<meta name="twitter:image" content="https://jasonsnowphotos.com/photos/og-share-image.jpg">
+<!-- This site is retired. Everything now lives at jasonwsnow.com/photo/.
+     Three layers so the redirect survives any one of them failing:
+       1. meta refresh at 0s  — Google treats this as a permanent redirect
+       2. location.replace()  — instant, and keeps this page out of history
+       3. the visible link    — for no-JS and for crawlers
+     No "noindex" on purpose: Google has to be able to index-and-follow this
+     page to pass the old URL's ranking signals through to the new one. -->
+<meta http-equiv="refresh" content="0; url=https://jasonwsnow.com/photo/">
+<link rel="canonical" href="https://jasonwsnow.com/photo/">
 
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
-<link rel="icon" type="image/png" href="favicon.png">
-<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Jason Snow Photography",
-  "url": "https://jasonsnowphotos.com/",
-  "image": "https://jasonsnowphotos.com/photos/og-share-image.jpg",
-  "description": "Las Vegas headshot photographer specializing in headshots for actors, models, and creatives.",
-  "areaServed": {
-    "@type": "City",
-    "name": "Las Vegas"
-  },
-  "founder": {
-    "@type": "Person",
-    "name": "Jason Snow",
-    "jobTitle": "Photographer"
+<style>
+  html, body { height: 100%; margin: 0; }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px;
+    background: #0d0d0d;
+    color: #f5f3f0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    text-align: center;
   }
-}
-</script>
+  h1 {
+    margin: 0 0 12px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+  }
+  p { margin: 0 0 22px; font-size: 0.95rem; color: #8a8579; }
+  a {
+    display: inline-block;
+    padding: 14px 24px;
+    border: 1px solid #333;
+    border-radius: 12px;
+    color: #f0b90b;
+    font-weight: 600;
+    text-decoration: none;
+  }
+</style>
 </head>
 <body>
 
-<div class="flash-overlay" id="flash-overlay"></div>
+  <main>
+    <h1>This site has moved</h1>
+    <p>Jason Snow&rsquo;s photography now lives at jasonwsnow.com</p>
+    <a href="https://jasonwsnow.com/photo/">Continue &rarr;</a>
+  </main>
+
 <script>
-  if (sessionStorage.getItem('flashed')) {
-    document.getElementById('flash-overlay').remove();
-  } else {
-    sessionStorage.setItem('flashed', '1');
-  }
-</script>
-
-<main class="card">
-
-  <header class="header">
-    <h1>Book Photos Today<br>With Jason&nbsp;Snow</h1>
-    <!-- Non-breaking spaces keep "Actors & Creatives" and "Las Vegas" together so
-         the line can never break on the ampersand or split the city name. -->
-    <p class="tagline">#1 in Headshots for Actors&nbsp;&amp;&nbsp;Creatives<br>in Las&nbsp;Vegas</p>
-  </header>
-
-  <!-- TESTIMONIALS: fade through one at a time. Add or remove <blockquote> blocks freely. -->
-  <section class="testimonials" id="testimonials" aria-label="Client testimonials">
-    <blockquote class="quote is-active">
-      <p>“Jason takes the best head shots in Las Vegas. All my actors use him and many casting directors recommend him.”</p>
-      <cite>Casting Director Rebecca Onkoski</cite>
-    </blockquote>
-    <blockquote class="quote">
-      <p>“Every casting director in Las Vegas I know prefers his photos. They just make everyone look good.”</p>
-      <cite>Anthony Logan, Always Talent Agency</cite>
-    </blockquote>
-    <blockquote class="quote">
-      <p>“Finally a headshot that actually looks like me.”</p>
-      <cite>David Malewicz, Las Vegas actor</cite>
-    </blockquote>
-  </section>
-
-  <!-- PHOTOS: swap the src on each img below to your real files (drop them in the /photos folder).
-       alt = for search engines. data-caption = shown under the photo in the lightbox.
-       To add another photo, copy one whole <div class="photo"> block and paste it in. -->
-  <section class="photos" id="photo-slider">
-    <div class="photo-track" id="photo-track">
-      <div class="photo"><img src="photos/las-vegas-actor-headshot-jason-snow-01.jpg" loading="eager" fetchpriority="high" alt="Kellbi, actress headshot photographed in a Las Vegas studio with natural and studio lighting" data-caption="Kellbi, Actress — Great headshot photographed in my studio with a mix of sunlight and studio lighting." draggable="false"></div>
-      <div class="photo"><img src="photos/las-vegas-actor-headshot-jason-snow-02.jpg" loading="lazy" decoding="async" alt="Kadence, Las Vegas actress headshot captured in studio with natural sunlight" data-caption="Kadence, Actress — This Las Vegas actress had a great smile that we captured in studio with natural sunlight." draggable="false"></div>
-      <div class="photo"><img src="photos/las-vegas-actor-headshot-jason-snow-03.jpg" loading="lazy" decoding="async" alt="Isaac, actress headshot captured in a Las Vegas studio before traveling to Europe" data-caption="Isaac, Actress — Captured Isaac in my studio in the evening several nights before traveling out to Europe for a photoshoot." draggable="false"></div>
-      <div class="photo"><img src="photos/las-vegas-actor-headshot-jason-snow-04.jpg" loading="lazy" decoding="async" alt="Honorable Krystal Bradford, official Las Vegas judicial headshot with American and Nevada flags" data-caption="Honorable Krystal Bradford, Las Vegas Judge — Took her official judicial photos displayed statewide." draggable="false"></div>
-      <div class="photo"><img src="photos/las-vegas-actor-headshot-jason-snow-05.jpg" loading="lazy" decoding="async" alt="Dale, a Navy veteran and Las Vegas actor, serious headshot portrait" data-caption="Dale, Actor — We had a lot of fun getting some great serious photos of this Navy veteran." draggable="false"></div>
-      <div class="photo"><img src="photos/las-vegas-actor-headshot-jason-snow-06.jpg" loading="lazy" decoding="async" alt="Dawson, Las Vegas actor headshot captured at sunrise with natural studio light" data-caption="Dawson, Actor — We caught his great smile at the end of a beautiful sunrise with the light coming in my studio." draggable="false"></div>
-      <div class="photo"><img src="photos/las-vegas-actor-headshot-jason-snow-07.jpg" loading="lazy" decoding="async" alt="Tia, Las Vegas actress headshot with bold glasses" data-caption="Tia, Actress — We really made these photos shine despite having to move locations mid shoot." draggable="false"></div>
-      <div class="photo"><img src="photos/las-vegas-actor-headshot-jason-snow-08.jpg" loading="lazy" decoding="async" alt="Robert, Las Vegas actor headshot on a clean white backdrop" data-caption="Robert, Actor — This new actor needed some better headshots to get the work he deserved. He's been super happy since." draggable="false"></div>
-      <div class="photo"><img src="photos/las-vegas-actor-headshot-jason-snow-09.jpg" loading="lazy" decoding="async" alt="Tia, Las Vegas actress headshot with a textured backdrop" data-caption="Tia, Actress — Other photographers never captured her the right way. We gave her a couple of looks to go with." draggable="false"></div>
-      <div class="photo"><img src="photos/las-vegas-actor-headshot-jason-snow-10.jpg" loading="lazy" decoding="async" alt="Dale, Las Vegas actor full-length portrait in natural light" data-caption="Dale, Actor — Dale wanted a full body shot to show himself off better. These came out great and used just natural light." draggable="false"></div>
-    </div>
-  </section>
-
-  <!-- LINKS: replace each placeholder href below with your real link/number/email. -->
-  <section class="links">
-    <a class="btn btn-primary sparkle-wrap" href="https://fantastical.app/realjsnow/headshots-with-jason-snow" target="_blank" rel="noopener">
-      <svg class="sparkle sp-twinkle sw1" viewBox="0 0 24 24"><path d="M12 0 L14.5 9.5 L24 12 L14.5 14.5 L12 24 L9.5 14.5 L0 12 L9.5 9.5 Z"/></svg>
-      <svg class="sparkle sp-twinkle sw2" viewBox="0 0 24 24"><path d="M12 0 L14.5 9.5 L24 12 L14.5 14.5 L12 24 L9.5 14.5 L0 12 L9.5 9.5 Z"/></svg>
-      <svg class="sparkle sp-twinkle sw3 silver" viewBox="0 0 24 24"><path d="M12 0 L14.5 9.5 L24 12 L14.5 14.5 L12 24 L9.5 14.5 L0 12 L9.5 9.5 Z"/></svg>
-      <svg class="sparkle sp-twinkle sw4" viewBox="0 0 24 24"><path d="M12 0 L14.5 9.5 L24 12 L14.5 14.5 L12 24 L9.5 14.5 L0 12 L9.5 9.5 Z"/></svg>
-      <svg class="sparkle sp-twinkle sw5 silver" viewBox="0 0 24 24"><path d="M12 0 L14.5 9.5 L24 12 L14.5 14.5 L12 24 L9.5 14.5 L0 12 L9.5 9.5 Z"/></svg>
-      <svg class="sparkle sp-twinkle sw6" viewBox="0 0 24 24"><path d="M12 0 L14.5 9.5 L24 12 L14.5 14.5 L12 24 L9.5 14.5 L0 12 L9.5 9.5 Z"/></svg>
-      <span class="btn-label">Book a Headshot</span>
-    </a>
-    <!-- Number is assembled by text-link.js at runtime so it is not in the page source for scrapers. -->
-    <a class="btn btn-text" id="text-btn" href="#">
-      <span class="btn-text-label">Text Me</span>
-    </a>
-    <a class="btn" href="about.html">
-      About Jason
-    </a>
-  </section>
-
-  <footer class="footer">
-    <p>&copy; <span id="year"></span> Jason Snow</p>
-  </footer>
-
-</main>
-
-<!-- Lightbox lives outside .card on purpose: .card is animated with a CSS
-     transform, and any transformed ancestor becomes the containing block for
-     position:fixed descendants — which broke this lightbox's full-viewport
-     sizing and centering. Keep it a direct child of <body>. -->
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
-  <button class="lightbox-close" id="lightbox-close" aria-label="Close photo">&larr; Back</button>
-  <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous photo">&#10094;</button>
-  <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next photo">&#10095;</button>
-  <div class="lightbox-scroll">
-    <figure class="lightbox-figure">
-      <img class="lightbox-img" id="lightbox-img" src="" alt="" draggable="false">
-      <figcaption class="lightbox-caption" id="lightbox-caption"></figcaption>
-    </figure>
-  </div>
-</div>
-
-<script src="protect-images.js"></script>
-<script src="slider.js"></script>
-<script src="text-link.js"></script>
-<script src="testimonials.js"></script>
-<script>
-  document.getElementById('year').textContent = new Date().getFullYear();
+  location.replace('https://jasonwsnow.com/photo/');
 </script>
 </body>
 </html>
